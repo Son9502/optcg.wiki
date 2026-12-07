@@ -26,7 +26,7 @@ Each player has a **Leader** and a stack of face-down **Life** cards. Every time
 
 ## Setting up
 
-1. Shuffle your deck and draw 5 cards. You may shuffle them back and draw 5 new ones, once.
+1. Shuffle your deck and draw 5 cards. You may shuffle them back and draw 5 new ones, once (mulligan).
 2. Put cards from the top of your deck face down as your Life, as many as your Leader's life value.
 3. Decide who goes first.
 
