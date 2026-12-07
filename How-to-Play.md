@@ -7,12 +7,12 @@ A plain-language introduction to the One Piece Card Game, for players who have n
 
 ## The goal
 
-Each player has a **Leader** and a stack of face-down **Life** cards. Every time your Leader is hit, you take one Life card into your hand. You win by hitting your opponent's Leader when they have **no Life left**. You also win if your opponent has to play on with an empty deck.*
+Each player has a **Leader** and a stack of face-down **Life** cards. Every time your Leader is hit, you take one Life card into your hand. You win by hitting your opponent's Leader when they have **no Life left**. You also win if your opponent has to play on with an empty deck (if their deck reaches 0).
 
 ## What you need
 
 - **1 Leader.** It starts in play, has its own power and ability, and sets your deck's color(s).
-- **A 50-card deck** of Characters, Events and Stages that match your Leader's color, with at most 4 copies of any one card.*
+- **A 50-card deck** of Characters, Events and Stages that match your Leader's color, with at most 4 copies of any one card.
 - **10 DON!! cards.** These are your energy. You gain more of them each turn.
 
 ## Card types
@@ -47,7 +47,7 @@ Each player has a **Leader** and a stack of face-down **Life** cards. Every time
 1. **Declare.** Rest your Leader or an active Character to attack. You can target the opponent's **Leader** or one of their **rested Characters**. A Character can't attack the turn it's played unless it has **Rush**.
 2. **Block.** The defender may rest a Character with **Blocker** to take the hit instead.
 3. **Counter.** The defender may trash cards from hand that show a **Counter** value (+1000 or +2000), or play Counter Events, to raise the defending card's power for this battle.
-4. **Compare power.** If the attacker's power is equal or higher, it wins.*
+4. **Compare power.** If the attacker's power is equal or higher, it wins.
    - A **Character** that loses is K.O.'d and goes to the trash.
    - A **Leader** that's hit loses 1 Life: the top Life card goes to its owner's hand. If that card has a **[Trigger]**, its owner may use the effect instead.
    - A Leader hit with **no Life left** loses the game.
