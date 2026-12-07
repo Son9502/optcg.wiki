@@ -39,7 +39,7 @@ Each player has a **Leader** and a stack of face-down **Life** cards. Every time
    - **Play a card** by resting DON!! equal to its cost.
    - **Attach DON!!** to your Leader or a Character: +1000 power for each one, during your turn only.
    - **Use abilities** printed on your cards.
-   - **Attack** (see below). Neither player can attack on their own first turn.*
+   - **Attack** (see below). Neither player can attack on their own first turn.
 5. **End.** "End of turn" effects happen, then it's your opponent's turn.
 
 ## Attacking
