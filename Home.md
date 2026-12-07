@@ -1,5 +1,3 @@
-# optcg wiki
-
 `optcg` is a Java engine for the One Piece Card Game, built as a text-based tool for learning and practising the game. The [README](https://github.com/Son9502/optcg#readme) covers what the project is and how to run it. This wiki holds the pages that change often or are useful to read on their own.
 
 ## New to the game?
